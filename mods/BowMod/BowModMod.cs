@@ -15,6 +15,7 @@ public sealed class BowModMod : IMod, IModDataPhase
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         var skill = context.AddSkill(Skill(BowTexts.Ui(context)));
         BowSkill.Patch(context, skill);
         BowSave.Patch(context, skill);

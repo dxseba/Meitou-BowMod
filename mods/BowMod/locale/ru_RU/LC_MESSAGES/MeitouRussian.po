@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+
+msgid "Skill with bows, kept apart from Crossbows. Raises bow accuracy and drawing speed, slowly up to level 60 and "
+msgstr "Навык с луками, держится отдельно от арбалетов. Повышает точность лука и скорость рисования, медленно до уровня 60 и выше. "
+
+msgid "faster from 61."
+msgstr "Быстрее, чем 61."
+
+msgid "-Drawing / reload speed:"
+msgstr "– Скорость натяжения и перезарядки:"
+
+msgid "-Attack targets with a bow"
+msgstr "- Нападайте на цели с луком"
+
+msgid "-Precision Shooting is shared with crossbows"
+msgstr "Точная стрельба делится с арбалетами"
